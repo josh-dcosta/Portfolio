@@ -360,51 +360,89 @@
 
                 <div class="evidence-box">
 
+                    <h4 class="evidence-subtitle">
+                        Pac-Man and Adversarial Search
+                    </h4>
+
                     <p>
                         One real-world application of search and adversarial
-                        reasoning in AI is chess engines like Stockfish. The
-                        MIT Press article, "How a Computer Plays Chess,"
-                        explains how chess programs use algorithms to analyze
-                        possible moves and choose the best decisions. Chess is
-                        a good example of intelligent problem-solving because
-                        an AI system has to consider different possibilities
-                        while anticipating what its opponent might do next.
-                        Rather than selecting moves randomly, the engine
-                        evaluates possible outcomes before it makes a
-                        decision.
+                        reasoning in AI is the Pac-Man game. A research paper
+                        by John DeNero and Dan Klein from UC Berkeley titled
+                        "Teaching Introductory Artificial Intelligence with
+                        Pac-Man" explains how AI techniques can be used to
+                        make decisions in the Pac-Man game. The paper
+                        describes how an AI system can analyze possible moves
+                        while considering the actions of the ghosts. Instead
+                        of choosing moves randomly, the system looks at
+                        different possibilities to determine which decision
+                        is most likely to help Pac-Man succeed.
                     </p>
 
                     <p>
-                        One important technique talked about in the article is
-                        the minimax algorithm. This allows an AI to search
-                        through possible moves and predict an opponent's
-                        responses. The algorithm organizes possible moves into
-                        a search tree, where each branch represents a
-                        different move and the resulting board position. The
-                        AI evaluates these positions and tries to make the
-                        move that gives it the best outcome, assuming its
-                        opponent will also make the strongest possible move.
-                        This is an example of adversarial reasoning because
-                        the system has to account for another player's
-                        decisions when planning its own strategy. The article
-                        also talks about pruning. This allows chess engines to
-                        avoid exploring certain branches that are not likely
-                        to affect their final decision. This makes the search
-                        process more efficient by reducing the number of
-                        possibilities the engine needs to look at.
+                        One important technique talked about in the paper is
+                        the minimax algorithm. This allows the AI to search
+                        through the possible moves and see or anticipate how
+                        ghosts respond. The search tree represents different
+                        possible game situations, with each branch showing a
+                        potential move and the resulting position. Pac-Man
+                        acts as the maximizing player because it tries to
+                        choose moves that lead to the best outcome. The
+                        ghosts in this case act as minimizing players since
+                        they try to create the worst outcome for Pac-Man. The
+                        AI evaluates three possible situations and chooses a
+                        move while assuming the ghosts will make the
+                        strongest responses. This is a good example of
+                        adversarial reasoning since the system has to
+                        consider an opponent's decision before making its
+                        own. I found this example to be interesting since it
+                        shows how search and adversarial reasoning work
+                        together to help AI plan ahead and make strategic
+                        decisions.
+                    </p>
+
+                    <h4 class="evidence-subtitle">
+                        AI-Powered Cybersecurity and Adversarial Planning
+                    </h4>
+
+                    <p>
+                        Another real-world application of adversarial
+                        reasoning is AI used in cybersecurity defense. A
+                        research paper published in ACM Transactions on
+                        Cyber-Physical Systems, titled "Automated
+                        Adversary-in-the-Loop Cyber-Physical Defense
+                        Planning," shows this. The paper explains how
+                        researchers made an AI Framework to help protect both
+                        computer networks and connected systems from
+                        cyberattacks. The framework considers both an
+                        attacker and a defender, who have opposing goals. The
+                        attacker tries to exploit weaknesses in a network,
+                        while the defender tries to protect the system by
+                        strengthening its security. This creates an
+                        adversarial situation where the defender has to
+                        consider the options of the attacker before trying to
+                        respond.
                     </p>
 
                     <p>
-                        I found this application interesting because it shows
-                        how multiple AI techniques work together to model
-                        intelligent behavior. Search allows a chess engine to
-                        look at possible moves and future positions, while
-                        adversarial reasoning helps it anticipate an
-                        opponent's responses. Together, these techniques allow
-                        AI systems to plan ahead and make strategic decisions.
-                        This shows how AI can approach complex problems by
-                        evaluating possible outcomes instead of simply
-                        reacting to the current situation.
+                        One technique used in this case that is important to
+                        note was a Markov Decision Process. This helps model
+                        the possible actions and decisions of the attacker.
+                        The researchers represent attack paths by using an
+                        attack graph, where nodes represent different stages
+                        or components of a system and branches represent
+                        possible actions an attacker could take. The AI uses
+                        reinforcement learning to help model the attacker's
+                        decisions. On the other hand, the defender uses
+                        Bayesian optimization to look at good ways to
+                        strengthen the network. The process is repeated so
+                        that the defender can adjust its strategy based on
+                        the attacker's potential behavior. This shows
+                        adversarial reasoning because the system has to
+                        account for an opposing agent's decisions when
+                        making its own strategy. I found this application to
+                        be interesting since cybersecurity is a field that is
+                        going to be integral going forward in the world of
+                        AI.
                     </p>
 
                 </div>
