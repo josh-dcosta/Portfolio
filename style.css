@@ -277,6 +277,19 @@ p {
     margin-bottom: 8px;
 }
 
+.evidence-subtitle {
+    font-family: 'Sora', 'Inter', sans-serif;
+    color: #111827;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+.evidence-subtitle:first-of-type {
+    margin-top: 0;
+}
+
 .evidence-box p {
     margin-bottom: 18px;
     color: #4b5563;
